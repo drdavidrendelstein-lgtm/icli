@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bounce animation for typing indicator */
+@keyframes bounce {
+  0%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-5px); }
+}
+
+.animate-bounce {
+  animation: bounce 1.2s infinite ease-in-out;
+}
+
+/* Prose overrides for chat messages */
+.prose p { margin: 0.2rem 0 !important; }
+.prose ul, .prose ol { margin: 0.3rem 0 !important; padding-left: 1.2rem !important; }
+.prose h1, .prose h2, .prose h3 { margin: 0.5rem 0 0.2rem !important; }
+.prose code { font-size: 0.8em !important; padding: 0.1em 0.3em; background: rgba(0,0,0,0.06); border-radius: 3px; }
+.prose pre { margin: 0.4rem 0 !important; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+/* Prevent text flash on page load */
+* { -webkit-tap-highlight-color: transparent; }
+
+/* Selection highlight */
+::selection { background-color: #bfdbfe; }
